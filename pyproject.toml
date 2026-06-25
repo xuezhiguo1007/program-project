@@ -5,10 +5,11 @@ description = "Distributed task scheduling demo using Prefect"
 readme = "README.md"
 requires-python = ">=3.12.3"
 dependencies = [
-    "prefect>=2.14.0",
+    "prefect==2.14.9",
     "httpx",
     "redis",
     "pydantic>=2.0.0",
+    "pandas",
 ]
 
 [project.scripts]
